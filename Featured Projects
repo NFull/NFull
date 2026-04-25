@@ -1,0 +1,11 @@
+## 🚀 Featured Projects
+
+### Animal Shelter Management 
+REST API to create, list, update, and remove animals and their health outcomes from a system
+- **Tech**: Node.js, Express, and SQLite
+- [View Project](https://github.com/NFull/animal-shelter-management)
+
+### Task Manager
+To-do list with local storage persistence
+- **Tech**: Node.js, Express, and SQLite
+- [View Project](https://github.com/NFull/assignment-10)
