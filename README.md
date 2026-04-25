@@ -11,6 +11,6 @@ I'm a mathematics/data science student learning web development and excited abou
 - Building responsive websites in my web development course
 - Creating a personal portfolio
 - Working on a REST API for an animal shelter utilizing role-based authorization and JWT-based authentication
-- 
+
 ## 📫 Let's Connect
 - **Email**: natalie.fullerton530@gmail.com
