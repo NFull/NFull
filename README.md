@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hey there, I'm Natalie! 👋
 
-<!--
-**NFull/NFull** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a mathematics/data science student learning web development and excited about building applications that solve real problems.
 
-Here are some ideas to get you started:
+## 🛠️ Technologies & Tools
+- **Languages**: JavaScript, Python, HTML, CSS
+- **Currently Learning**: React, Node.js
+- **Tools**: VS Code, Git, GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 What I'm Currently Working On
+- Building responsive websites in my web development course
+- Creating a personal portfolio
+- Working on a REST API for an animal shelter utilizing role-based authorization and JWT-based authentication
+- 
+## 📫 Let's Connect
+- **Email**: natalie.fullerton530@gmail.com
