@@ -1,7 +1,8 @@
 ## 🚀 Featured Projects
 
 ### Animal Shelter Management 
-REST API to create, list, update, and remove animals and their health outcomes from a system
+REST API utilizing role-based authorization and JWT-based authentication
+- I created this API as a tool for shelters to effectively document and manage the animals that they are taking care of. Authentication and Authorization backend technologies are interesting, so I made this project reliant on said technologies in order to function. Finishing this project enhanced my skills and deepend my understanding of those concepts. 
 - **Tech**: Node.js, Express, and SQLite
 - [View Project](https://github.com/NFull/animal-shelter-management)
 
